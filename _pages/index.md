@@ -17,7 +17,7 @@ redirect_from:
 # 📄 About
 I am currently an Associate Professor at the School of Artificial Intelligence, <a href='https://en.wikipedia.org/wiki/Beijing_Normal_University' target="_blank">Beijing Normal University</a>.
 
-My team focuses on creating humanoid agents that learn and act in 3D worlds, specifically through the capture and generation of realistic human motion, appearance, and behavior. We work closely with <a href="https://scholar.google.com/citations?user=ogXIdlYAAAAJ&hl=en" target="_blank">Prof. Yebin Liu</a>.
+My team focuses on creating humanoid agents that learn and act in 3D worlds, specifically through the capture and generation of realistic human motion, appearance, and behavior. We work closely with <a href="https://liuyebin.xyz" target="_blank">Prof. Yebin Liu</a>.
 
 I am looking for self-motivated Ph.D./Master students with strong research interests in 3D Vision, Computer Graphics, and Embodied AI.
 
@@ -240,12 +240,12 @@ Technical Papers Committee for SIGGRAPH (Asia)
 # 🌏 Collaborators
 
 I have been fortunately advised by and working with:<br />
-<a href="https://www.au.tsinghua.edu.cn/en/info/1096/3380.htm" target="_blank">Prof. Yebin Liu 刘烨斌 (Tsinghua University)</a>,<br />
+<a href="https://liuyebin.xyz" target="_blank">Prof. Yebin Liu 刘烨斌 (Tsinghua University)</a>,<br />
 <a href="http://www.cbsr.ia.ac.cn/users/znsun" target="_blank">Prof. Zhenan Sun 孙哲南 (Institute of Automation, CAS)</a>,<br />
 <a href="https://wlouyang.github.io" target="_blank">Prof. Wanli Ouyang 欧阳万里 (Shanghai AI Lab)</a>,<br />
 and <a href="https://scholar.google.com/citations?hl=en&user=6z0m_ZMAAAAJ#d=gsc_md_cod&t=1714397341598&u=%2Fcitations%3Fview_op%3Dlist_colleagues%26hl%3Den%26json%3D%26user%3D6z0m_ZMAAAAJ%23t%3Dgsc_cod_lc" target="_blank">More</a>.
 
-<!-- PostDoc, <strong>Tsinghua University</strong> (Advisor: <a href="https://liuyebin.com" target="_blank">Prof. Yebin Liu</a>)<br /> 
+<!-- PostDoc, <strong>Tsinghua University</strong> (Advisor: <a href="https://liuyebin.xyz" target="_blank">Prof. Yebin Liu</a>)<br /> 
 Ph.D., <strong>Institute of Automation, Chinese Academy of Sciences</strong> (Advisor: <a href="http://www.cbsr.ia.ac.cn/users/znsun" target="_blank">Prof. Zhenan Sun</a>)<br /> 
 Visiting Student, <strong>The University of Sydney</strong> (Advisor: <a href="https://wlouyang.github.io" target="_blank">Prof. Wanli Ouyang</a>)<br /> 
 B.E., <strong>South China University of Technology</strong> -->

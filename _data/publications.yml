@@ -102,7 +102,7 @@ items:
     paper: "https://arxiv.org/abs/2410.20389"
     topics:
       - Motion Generation
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/thumbnail/lodgepp.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/thumbnail/lodgepp.jpg"
 
   - id: stereo-talker-2025
     title: "Stereo-Talker: Audio-driven 3D Human Synthesis with Prior-Guided Mixture-of-Experts"
@@ -141,7 +141,7 @@ items:
     code: "https://github.com/jiajunzhang16/ins-hoi"
     topics:
       - Motion Understanding
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/thumbnail/inshoi.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/thumbnail/inshoi.jpg"
 
   - id: manidext-2025
     title: "ManiDext: Hand-Object Manipulation Synthesis via Continuous Correspondence Embeddings and Residual-Guided Diffusion"
@@ -154,7 +154,7 @@ items:
     paper: "https://arxiv.org/abs/2409.09300"
     topics:
       - Motion Generation
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/thumbnail/manidext.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/thumbnail/manidext.jpg"
 
   - id: hfm-gs-2025
     title: "HFM-GS: Half-Face Mapping 3DGS Avatar Based Real-Time HMD Removal"
@@ -201,7 +201,7 @@ items:
     paper: "https://openaccess.thecvf.com/content/CVPR2025/papers/Pang_ManiVideo_Generating_Hand-Object_Manipulation_Video_with_Dexterous_and_Generalizable_Grasping_CVPR_2025_paper.pdf"
     topics:
       - Motion Understanding
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/thumbnail/manivideo.png"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/thumbnail/manivideo.png"
 
   - id: edmg-2025
     title: "EDMG: Towards Efficient Long Dance Motion Generation with Fundamental Movements from Dance Genres"
@@ -227,7 +227,7 @@ items:
     topics:
       - Animatable Avatar
       - Clothed Human
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/arXiv23/layga.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/arXiv23/layga.jpg"
 
   - id: proxycap-2024
     title: "ProxyCap: Real-time Monocular Full-body Capture in World Space via Human-Centric Proxy-to-Motion Learning"
@@ -259,8 +259,8 @@ items:
     year: 2024
     topics:
       - Motion Capture
-    project_page: "https://www.liuyebin.com/HHMR/HHMR.html"
-    paper: "https://www.liuyebin.com/HHMR/HHMR.html"
+    project_page: "https://www.liuyebin.xyz/HHMR/HHMR.html"
+    paper: "https://www.liuyebin.xyz/HHMR/HHMR.html"
     feature: "Highlight Paper"
     bibtex: |
       @inproceedings{li2024hhmr,
@@ -303,7 +303,7 @@ items:
       - Animatable Avatar
     project_page: "https://yuelangx.github.io/gaussianheadavatar"
     code: "https://github.com/YuelangX/Gaussian-Head-Avatar"
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/arXiv23/guassianhead.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/arXiv23/guassianhead.jpg"
 
   - id: control4d-2024
     title: "Control4D: Efficient 4D Portrait Editing with Text"
@@ -313,7 +313,7 @@ items:
     ccf_rank: "A"
     year: 2024
     project_page: "https://control4darxiv.github.io"
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/arXiv23/control4d.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/arXiv23/control4d.jpg"
 
   - id: humannorm-2024
     title: "HumanNorm: Learning Normal Diffusion Model for High-quality and Realistic 3D Human Generation"
@@ -346,7 +346,7 @@ items:
         booktitle={Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition},
         year={2024}
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/arXiv23/lodge.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/arXiv23/lodge.jpg"
 
   - id: choi-2024
     title: "Learning Explicit Contact for Implicit Reconstruction of Hand-held Objects from Monocular Images"
@@ -378,7 +378,7 @@ items:
     year: 2023
     topics:
       - Animatable Avatar
-    project_page: "http://www.liuyebin.com/havatar"
+    project_page: "http://www.liuyebin.xyz/havatar"
     paper: "https://arxiv.org/pdf/2309.17128.pdf"
     bibtex: |
       @article{zhao2023havatar,
@@ -387,7 +387,7 @@ items:
         journal={ACM Transactions on Graphics (TOG)},
         year={2023},
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/thumbnail/havatar.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/thumbnail/havatar.jpg"
 
   - id: intrinsic-2023
     title: "Leveraging Intrinsic Properties for Non-Rigid Garment Alignment"
@@ -508,7 +508,7 @@ items:
     year: 2023
     topics:
       - Animatable Avatar
-    project_page: "https://liuyebin.com/AvatarRex"
+    project_page: "https://liuyebin.xyz/AvatarRex"
     paper: "https://arxiv.org/abs/2305.04789"
     bibtex: |
       @article{zheng2023avatarrex,
@@ -519,7 +519,7 @@ items:
         number={4},
         year={2023},
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/siggraph23/AvatarRex.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/siggraph23/AvatarRex.jpg"
 
   - id: latentavatar-2023
     title: "LatentAvatar: Learning Latent Expression Code for Expressive Neural Head Avatar"
@@ -530,7 +530,7 @@ items:
     year: 2023
     topics:
       - Animatable Avatar
-    project_page: "https://liuyebin.com/latentavatar"
+    project_page: "https://liuyebin.xyz/latentavatar"
     paper: "https://arxiv.org/abs/2305.01190"
     code: "https://github.com/YuelangX/LatentAvatar"
     bibtex: |
@@ -540,7 +540,7 @@ items:
         booktitle={ACM SIGGRAPH 2023 Conference Proceedings},
         year={2023}
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/siggraph23/latentAvatar.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/siggraph23/latentAvatar.jpg"
 
   - id: avatarmav-2023
     title: "AvatarMAV: Fast 3D Head Avatar Reconstruction Using Motion-Aware Neural Voxels"
@@ -551,7 +551,7 @@ items:
     year: 2023
     topics:
       - Animatable Avatar
-    project_page: "https://liuyebin.com/avatarmav"
+    project_page: "https://liuyebin.xyz/avatarmav"
     paper: "https://arxiv.org/abs/2211.13206"
     code: "https://github.com/YuelangX/AvatarMAV"
     bibtex: |
@@ -561,7 +561,7 @@ items:
         booktitle={ACM SIGGRAPH 2023 Conference Proceedings},
         year={2023}
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/siggraph23/AvatarMAV.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/siggraph23/AvatarMAV.jpg"
 
   - id: styleavatar-2023
     title: "StyleAvatar: Real-time Photo-realistic Portrait Avatar from a Single Video"
@@ -572,7 +572,7 @@ items:
     year: 2023
     topics:
       - Animatable Avatar
-    project_page: "https://liuyebin.com/styleavatar/styleavatar.html"
+    project_page: "https://liuyebin.xyz/styleavatar/styleavatar.html"
     paper: "https://arxiv.org/abs/2305.00942"
     code: "https://github.com/LizhenWangT/StyleAvatar"
     bibtex: |
@@ -582,7 +582,7 @@ items:
         booktitle={ACM SIGGRAPH 2023 Conference Proceedings},
         year={2023}
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/siggraph23/styleAvatar.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/siggraph23/styleAvatar.jpg"
 
   - id: closet-2023
     title: "CloSET: Modeling Clothed Humans on Continuous Surface with Explicit Template Decomposition"
@@ -615,7 +615,7 @@ items:
     topics:
       - Clothed Human
       - Animatable Avatar
-    project_page: "https://liuyebin.com/tensor4d/tensor4d.html"
+    project_page: "https://liuyebin.xyz/tensor4d/tensor4d.html"
     paper: "https://arxiv.org/pdf/2211.11610.pdf"
     code: "https://github.com/DSaurus/Tensor4D"
     bibtex: |
@@ -685,7 +685,7 @@ items:
     year: 2022
     topics:
       - Clothed Human
-    project_page: "http://www.liuyebin.com"
+    project_page: "http://www.liuyebin.xyz"
     paper: "https://dl.acm.org/doi/abs/10.1145/3550469.3555409"
     bibtex: |
       @inproceedings{shao2022floren,
@@ -694,7 +694,7 @@ items:
         booktitle={SIGGRAPH Asia Conference Papers},
         year={2022}
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/siggraph22/floren.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/siggraph22/floren.jpg"
 
   - id: diffustereo-2022
     title: "DiffuStereo: High Quality Human Reconstruction via Diffusion-based Stereo Using Sparse Cameras"
@@ -704,7 +704,7 @@ items:
     year: 2022
     topics:
       - Clothed Human
-    project_page: "http://www.liuyebin.com"
+    project_page: "http://www.liuyebin.xyz"
     paper: "https://arxiv.org/pdf/2207.08000.pdf"
     code: "https://github.com/DSaurus/DiffuStereo"
     feature: "Oral Paper"
@@ -715,7 +715,7 @@ items:
         booktitle={European Conference on Computer Vision},
         year={2022}
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/eccv22teaser/diffustereo.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/eccv22teaser/diffustereo.jpg"
 
   - id: fite-2022
     title: "Learning Implicit Templates for Point-Based Clothed Human Modeling"
@@ -735,7 +735,7 @@ items:
         booktitle={European Conference on Computer Vision},
         year={2022}
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/eccv22teaser/fite.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/eccv22teaser/fite.jpg"
 
   - id: avatarcap-2022
     title: "AvatarCap: Animatable Avatar Conditioned Monocular Human Volumetric Capture"
@@ -745,7 +745,7 @@ items:
     year: 2022
     topics:
       - Animatable Avatar
-    project_page: "https://liuyebin.com/avatarcap/avatarcap.html"
+    project_page: "https://liuyebin.xyz/avatarcap/avatarcap.html"
     paper: "https://arxiv.org/pdf/2207.02031.pdf"
     code: "https://github.com/lizhe00/AvatarCap"
     bibtex: |
@@ -755,7 +755,7 @@ items:
         booktitle={European Conference on Computer Vision},
         year={2022},
       }
-    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.com/eccv22teaser/avatarcap.jpg"
+    image: "https://web.archive.org/web/20250911070241im_/http://www.liuyebin.xyz/eccv22teaser/avatarcap.jpg"
 
   - id: intaghand-2022
     title: "Interacting Attention Graph for Single Image Two-Hand Reconstruction"
@@ -766,7 +766,7 @@ items:
     year: 2022
     topics:
       - Motion Capture
-    project_page: "http://www.liuyebin.com/IntagHand/Intaghand.html"
+    project_page: "http://www.liuyebin.xyz/IntagHand/Intaghand.html"
     paper: "https://arxiv.org/pdf/2203.09364.pdf"
     code: "https://github.com/Dw1010/IntagHand"
     citations_data: "6z0m_ZMAAAAJ:qxL8FJ1GzNcC"
@@ -789,7 +789,7 @@ items:
     year: 2022
     topics:
       - Clothed Human
-    project_page: "http://www.liuyebin.com/dbfield/dbfield.html"
+    project_page: "http://www.liuyebin.xyz/dbfield/dbfield.html"
     paper: "https://arxiv.org/pdf/2106.03798.pdf"
     code: "https://github.com/DSaurus/DoubleField"
     bibtex: |
@@ -810,7 +810,7 @@ items:
     year: 2022
     topics:
       - Animatable Avatar
-    project_page: "https://liuyebin.com/slrf/slrf.html"
+    project_page: "https://liuyebin.xyz/slrf/slrf.html"
     paper: "https://arxiv.org/pdf/2203.14478.pdf"
     code: "https://zhengzerong.github.io"
     bibtex: |
@@ -829,7 +829,7 @@ items:
   #   year: 2022
   #   topics:
   #     - Motion Capture
-  #   project_page: "http://www.liuyebin.com/realtime_cap_project/realtotalcap/realtotalcap.html"
+  #   project_page: "http://www.liuyebin.xyz/realtime_cap_project/realtotalcap/realtotalcap.html"
   #   bibtex: |
   #     coming
 
